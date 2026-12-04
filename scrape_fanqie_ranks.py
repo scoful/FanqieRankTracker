@@ -10,10 +10,12 @@ from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_pla
 
 from scripts.board_config import (
     BOARDS,
+    compact_to_dash,
     find_board,
     init_url,
     parse_board_args,
     rank_prefix,
+    run_date_compact,
     snapshot_path,
     task_state_path,
 )
@@ -151,8 +153,8 @@ def scrape_one_board(page, board_cfg: dict, limit: int = 30, sleep_sec: float = 
     channel = board_cfg["channel"]
     board = board_cfg["board"]
     label = board_cfg["label"]
-    date_str = datetime.now().strftime("%Y%m%d")
-    date_dash = datetime.now().strftime("%Y-%m-%d")
+    date_str = run_date_compact()
+    date_dash = compact_to_dash(date_str)
     output_file = snapshot_path(channel, board, date_str)
     state_file = task_state_path(channel, board, date_str)
     prefix = rank_prefix(board_cfg["gender"], board_cfg["rank_type"])

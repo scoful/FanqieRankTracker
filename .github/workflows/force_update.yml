@@ -65,6 +65,7 @@ jobs:
         DASH_DATE="${TARGET:0:4}-${TARGET:4:2}-${TARGET:6:2}"
         echo "dash_date=$DASH_DATE" >> $GITHUB_OUTPUT
         echo "📅 目标日期: $DASH_DATE"
+        echo "RUN_DATE=$TARGET" >> $GITHUB_ENV
 
     - name: Set up Python
       uses: actions/setup-python@v6

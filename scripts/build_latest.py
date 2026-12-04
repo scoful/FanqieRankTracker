@@ -31,6 +31,7 @@ from scripts.board_config import (
     market_path,
     parse_board_args,
     repo_root,
+    run_date_dash,
     snapshot_dir,
     snapshot_path,
     trend_path,
@@ -1191,7 +1192,7 @@ def build_one_board(channel: str, board: str, base_dir: str,
 
     latest_data = load_snapshot(latest_snap_path)
     snap_date = latest_data.get("date", "")
-    today = __import__("datetime").datetime.now().strftime("%Y-%m-%d")
+    today = run_date_dash()
     if not target_date and snap_date != today:
         print(f"⚠️  {label} 最新快照是 {snap_date} 而非今日 {today}，"
               f"可能爬取失败")

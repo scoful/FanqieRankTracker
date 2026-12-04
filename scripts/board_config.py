@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+from datetime import datetime
 from typing import Dict, List, Optional, Tuple
 
 # (channel, board) 主键
@@ -185,3 +186,20 @@ def compact_to_dash(date_compact: str) -> str:
 
 def dash_to_compact(date_dash: str) -> str:
     return date_dash.replace("-", "")
+
+
+def run_date_compact() -> str:
+    """本次运行的目标日期（YYYYMMDD）。
+
+    以工作流注入的 RUN_DATE 为准，保证一次 run 内所有榜单共用同一天；
+    未设置（本地运行等）时回退到当前日期。
+    """
+    env = os.environ.get("RUN_DATE", "").strip()
+    if env:
+        return env
+    return datetime.now().strftime("%Y%m%d")
+
+
+def run_date_dash() -> str:
+    """本次运行的目标日期（YYYY-MM-DD）。"""
+    return compact_to_dash(run_date_compact())

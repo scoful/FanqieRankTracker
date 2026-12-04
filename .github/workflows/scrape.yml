@@ -48,6 +48,7 @@ jobs:
           fi
         done
         echo "need_scrape=$NEED" >> $GITHUB_OUTPUT
+        echo "run_date=$TODAY" >> $GITHUB_OUTPUT
 
     - name: Set up Python
       uses: actions/setup-python@v6
@@ -68,10 +69,12 @@ jobs:
       run: python -u scrape_fanqie_ranks.py
       env:
         GITHUB_ACTIONS: true
+        RUN_DATE: ${{ steps.check_data.outputs.run_date }}
 
     - name: Build Latest Data with AI Summary
       run: pip install openai && python -u scripts/build_latest.py
       env:
+        RUN_DATE: ${{ steps.check_data.outputs.run_date }}
         API_BASE_URL: ${{ secrets.API_BASE_URL }}
         API_KEY: ${{ secrets.API_KEY }}
         API_MODEL: ${{ secrets.API_MODEL }}
