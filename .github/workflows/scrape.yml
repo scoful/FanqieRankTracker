@@ -104,6 +104,11 @@ jobs:
       with:
         path: '.'
 
+    # deploy-pages 依赖的 artifact 元数据接口是最终一致的（实测延迟 0.4~6s），
+    # 上传后立即查询会 Found 0 artifacts；等待后再部署。
+    - name: Wait for artifact visibility
+      run: sleep 15
+
     - name: Deploy to GitHub Pages
       id: deployment
       uses: actions/deploy-pages@v5
