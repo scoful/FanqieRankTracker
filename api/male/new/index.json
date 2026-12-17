@@ -2,14 +2,14 @@
   "channel": "male",
   "board": "new",
   "label": "男频新书榜",
-  "date": "2026-12-16",
-  "prev_date": "2026-12-15",
+  "date": "2026-12-17",
+  "prev_date": "2026-12-16",
   "types": [
     {
       "type": "all",
       "url": "api/male/new/all.json",
       "category_count": 19,
-      "book_count": 372
+      "book_count": 373
     },
     {
       "type": "西方奇幻",
@@ -84,7 +84,7 @@
     {
       "type": "悬疑灵异",
       "url": "api/male/new/%E6%82%AC%E7%96%91%E7%81%B5%E5%BC%82.json",
-      "book_count": 19
+      "book_count": 20
     },
     {
       "type": "抗战谍战",
