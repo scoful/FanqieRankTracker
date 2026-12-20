@@ -2,14 +2,14 @@
   "channel": "female",
   "board": "new",
   "label": "女频新书榜",
-  "date": "2026-12-19",
-  "prev_date": "2026-12-18",
+  "date": "2026-12-20",
+  "prev_date": "2026-12-19",
   "types": [
     {
       "type": "all",
       "url": "api/female/new/all.json",
       "category_count": 18,
-      "book_count": 360
+      "book_count": 350
     },
     {
       "type": "古风世情",
@@ -59,7 +59,7 @@
     {
       "type": "悬疑脑洞",
       "url": "api/female/new/%E6%82%AC%E7%96%91%E8%84%91%E6%B4%9E.json",
-      "book_count": 20
+      "book_count": 10
     },
     {
       "type": "古言脑洞",
