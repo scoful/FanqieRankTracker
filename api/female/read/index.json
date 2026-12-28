@@ -2,14 +2,14 @@
   "channel": "female",
   "board": "read",
   "label": "女频阅读榜",
-  "date": "2026-12-27",
-  "prev_date": "2026-12-26",
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
   "types": [
     {
       "type": "all",
       "url": "api/female/read/all.json",
       "category_count": 18,
-      "book_count": 360
+      "book_count": 350
     },
     {
       "type": "古风世情",
@@ -64,7 +64,7 @@
     {
       "type": "古言脑洞",
       "url": "api/female/read/%E5%8F%A4%E8%A8%80%E8%84%91%E6%B4%9E.json",
-      "book_count": 20
+      "book_count": 10
     },
     {
       "type": "快穿",
