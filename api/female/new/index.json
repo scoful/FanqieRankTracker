@@ -2,14 +2,14 @@
   "channel": "female",
   "board": "new",
   "label": "女频新书榜",
-  "date": "2026-12-29",
-  "prev_date": "2026-12-28",
+  "date": "2026-12-30",
+  "prev_date": "2026-12-29",
   "types": [
     {
       "type": "all",
       "url": "api/female/new/all.json",
       "category_count": 18,
-      "book_count": 330
+      "book_count": 360
     },
     {
       "type": "古风世情",
@@ -49,7 +49,7 @@
     {
       "type": "现言脑洞",
       "url": "api/female/new/%E7%8E%B0%E8%A8%80%E8%84%91%E6%B4%9E.json",
-      "book_count": 0
+      "book_count": 20
     },
     {
       "type": "宫斗宅斗",
@@ -69,7 +69,7 @@
     {
       "type": "快穿",
       "url": "api/female/new/%E5%BF%AB%E7%A9%BF.json",
-      "book_count": 10
+      "book_count": 20
     },
     {
       "type": "青春甜宠",
